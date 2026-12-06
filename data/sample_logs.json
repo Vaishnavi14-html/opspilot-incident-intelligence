@@ -1,0 +1,6 @@
+[
+  {"timestamp":"2026-12-06T10:00:00Z","service":"checkout-api","level":"ERROR","message":"upstream dependency timeout","trace_id":"trace-1001"},
+  {"timestamp":"2026-12-06T10:00:12Z","service":"checkout-api","level":"ERROR","message":"upstream dependency timeout","trace_id":"trace-1002"},
+  {"timestamp":"2026-12-06T10:01:00Z","service":"inventory-api","level":"CRITICAL","message":"database connection refused","trace_id":"trace-1003"},
+  {"timestamp":"2026-12-06T10:01:30Z","service":"checkout-api","level":"INFO","message":"health check passed"}
+]
